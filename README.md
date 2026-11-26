@@ -2,7 +2,7 @@
 
 Reference implementation and synthetic benchmark data accompanying the manuscript:
 
-> **A neural implicit method for three-dimensional geological modelling with finite-fault encoding**
+> **A finite-fault encoding method for neural implicit geological modelling**
 
 ## Overview
 
@@ -60,7 +60,7 @@ All hyperparameters (network widths, Softplus $\beta$, optimizers, learning rate
 
 ## Contact
 
-For questions regarding the code, please contact: suizhe (`suizhe200@gmail.com`).
+For questions regarding the code, please contact: Zhe Sui (`suizhe200@gmail.com`).
 
 ## License
 
