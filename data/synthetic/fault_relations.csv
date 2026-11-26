@@ -1,0 +1,3 @@
+source_type,source_name,target_type,target_name,relation,confidence,source_note
+fault,F1_finite,series,0,does_not_cut,synthetic_truth,young cover deposited after faulting
+fault,F1_finite,series,1,cuts,synthetic_truth,older conformable sequence is faulted

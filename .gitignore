@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Generated training outputs and checkpoints
+outputs/
+*.pt
+*.pth
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/

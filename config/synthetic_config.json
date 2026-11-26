@@ -1,0 +1,44 @@
+{
+  "seed": 42,
+  "domain_extent_m": [0.0, 2600.0, 0.0, 1200.0, -1150.0, 250.0],
+  "grid_spacing_m": [10.0, 10.0, 10.0],
+  "fault": {
+    "center_m": [1300.0, 600.0, -680.0],
+    "strike_deg": 25.0,
+    "dip_deg": 68.0,
+    "semi_axes_m": [850.0, 460.0],
+    "is_finite": true,
+    "trend_order": 2,
+    "trend_ridge": 1e-4,
+    "residual_hidden_dim": 128,
+    "residual_scale": 0.25,
+    "softplus_beta": 20.0,
+    "optimizer": "Adam",
+    "learning_rate": 1e-3,
+    "epochs": 300,
+    "normal_weight": 0.1
+  },
+  "stratigraphy": {
+    "horizon_names": ["H5", "H4", "H3", "H2", "H1"],
+    "horizon_levels_m": [340.0, 155.0, 5.0, -145.0, -300.0],
+    "series_fault_matrix": [[false, true]],
+    "target_scale_m": 300.0,
+    "hidden_layers": 3,
+    "hidden_dim": 96,
+    "softplus_beta": 5.0,
+    "optimizer": "AdamW",
+    "learning_rate": 2.5e-3,
+    "weight_decay": 1e-6,
+    "epochs": 1400
+  },
+  "evaluation": {
+    "section_u_m": {
+      "center": 0.0,
+      "near_tip": 663.0,
+      "outside_tip": 918.0
+    },
+    "v_range_m": [-650.0, 400.0],
+    "v_step_m": 2.5,
+    "offset_w_m": 0.001
+  }
+}
